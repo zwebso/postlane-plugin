@@ -1,0 +1,19 @@
+{
+  "name": "postlane",
+  "version": "0.1.0",
+  "description": "Send transactional email with the Postlane API. Use for welcome mail, password resets, receipts, and notifications.",
+  "author": {
+    "name": "Postlane",
+    "email": "hello@postlane.email",
+    "url": "https://www.postlane.email"
+  },
+  "homepage": "https://www.postlane.email/docs",
+  "repository": "https://github.com/zwebso/postlane",
+  "license": "MIT",
+  "keywords": ["email", "transactional", "postlane", "password-reset", "notifications"],
+  "icon": "./assets/postlane-logo-cursor.png",
+  "documentationUrl": "https://www.postlane.email/docs",
+  "supportUrl": "https://www.postlane.email/contact",
+  "privacyPolicyUrl": "https://www.postlane.email/privacy",
+  "termsOfServiceUrl": "https://www.postlane.email/terms"
+}
