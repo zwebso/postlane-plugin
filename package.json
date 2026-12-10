@@ -14,7 +14,7 @@
     "node": ">=18"
   },
   "scripts": {
-    "test": "node --test mcp/server.test.mjs"
+    "test": "node --test mcp/server.test.mjs claude.test.mjs"
   },
   "keywords": ["mcp", "email", "transactional", "postlane"],
   "homepage": "https://www.postlane.email/docs",

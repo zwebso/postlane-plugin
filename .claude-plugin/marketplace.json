@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "postlane",
-      "source": "./",
+      "source": "./claude",
       "description": "Send transactional email with the Postlane API. Use for welcome mail, password resets, receipts, and notifications."
     }
   ]

@@ -23,11 +23,11 @@ Every install needs a key the user creates at https://www.postlane.email/app/api
 ## Claude Code
 
 ```bash
-claude plugin marketplace add zwebso/postlane
+claude plugin marketplace add zwebso/postlane-plugin
 claude plugin install postlane@postlane
 ```
 
-The Claude directory listing is the skill only. It does not start a program on the user's computer. Application code calls the HTTP API with a key the user creates.
+The Claude plugin is the `claude/` folder, and it holds the skill only. It does not start a program on the user's computer or read a key from it. Application code calls the HTTP API with a key the user creates.
 
 ## Gemini CLI
 
@@ -68,9 +68,9 @@ The plugin stores nothing on your machine. When a Postlane tool runs, it sends y
 | Agent | Manifest |
 | --- | --- |
 | Cursor | `.cursor-plugin/plugin.json` and `mcp.json` |
-| Claude Code | `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` |
+| Claude Code | `.claude-plugin/marketplace.json`, which points at `claude/.claude-plugin/plugin.json` |
 | Gemini CLI | `gemini-extension.json` |
 | Codex and ChatGPT | `.codex-plugin/plugin.json` |
 | MCP Registry and npm | `server.json` and `package.json` |
 
-Keep `version` the same in all of them when you release.
+Keep `version` the same in all of them when you release. `claude/skills/postlane/SKILL.md` is a copy of `skills/postlane/SKILL.md`; copy it again after each skill change, and `npm test` fails until you do.

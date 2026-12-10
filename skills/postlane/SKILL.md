@@ -22,7 +22,7 @@ Application code calls the HTTP API with `fetch`. Use the Postlane MCP tools onl
 
 ```http
 POST https://www.postlane.email/v1/emails
-Authorization: Bearer pl_live_…
+Authorization: Bearer YOUR_API_KEY
 Content-Type: application/json
 Idempotency-Key: welcome-user-123
 ```
